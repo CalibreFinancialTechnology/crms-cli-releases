@@ -29,25 +29,6 @@ add the folder to your `PATH`.
 crms version
 ```
 
-## First-run
-
-```sh
-crms auth login --email you@yourorg.example --client <your-client-name>
-```
-
-On a TTY this opens your browser for SSO. For headless contexts, pipe a
-PAT:
-
-```sh
-echo "$MY_PAT" | crms auth login --pat-stdin --email you@yourorg.example --client <your-client-name>
-```
-
-Once logged in:
-
-```sh
-crms research notes search --subject "BHP"
-```
-
 ## Documentation
 
 User guide, recipes, and full reference are in the CalibreRMS Knowledge
